@@ -1,0 +1,9 @@
+{
+  "name": "jobfit-os",
+  "version": "1.0.0",
+  "description": "Cross-agent career skill for honest resume-to-job matching, ATS review, gap planning, and interview preparation",
+  "compatible_agents": ["codex", "claude", "gemini"],
+  "entry": "SKILL.md",
+  "outputs": ["jobfit_report", "resume_improvement_plan", "interview_prep"],
+  "license": "MIT"
+}
